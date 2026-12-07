@@ -4,8 +4,8 @@
 <text class="t" x="28" y="42">Linguagens mais usadas</text>
 <clipPath id="b"><rect x="28" y="62" width="424" height="12" rx="6"/></clipPath>
 <g clip-path="url(#b)">
-<rect x="28.0" y="62" width="299.0" height="12" fill="#F1E05A"/>
-<rect x="326.5" y="62" width="98.9" height="12" fill="#8E6BD8"/>
+<rect x="28.0" y="62" width="299.1" height="12" fill="#F1E05A"/>
+<rect x="326.6" y="62" width="98.8" height="12" fill="#8E6BD8"/>
 <rect x="424.9" y="62" width="25.8" height="12" fill="#E34C26"/>
 <rect x="450.2" y="62" width="2.3" height="12" fill="#4B8BBE"/>
 </g>
