@@ -98,7 +98,7 @@ RPA em Python que lê uma planilha de produtos e preenche o cadastro no sistema 
 <!-- PROJETOS:INICIO -->
 | Projeto | O que é | Linguagem | Atualizado |
 |---|---|---|---|
-| [**ecd-em-dia**](https://github.com/Du-Edu-Duarte/ecd-em-dia) | — | JavaScript | 09 dez 2026 |
+| [**ecd-em-dia**](https://github.com/Du-Edu-Duarte/ecd-em-dia) | — | JavaScript | 10 dez 2026 |
 | [**ecd-run**](https://github.com/Du-Edu-Duarte/ecd-run) | ECD Run - cronometragem e classificação de corridas (ECD Tecnologia) | JavaScript | 08 dez 2026 |
 | [**ecd-financas**](https://github.com/Du-Edu-Duarte/ecd-financas) | ECD Financas: fluxo de caixa, contas a pagar e recebr, cartoes, metas e relatorios. Demo ECD Tecnologia. | JavaScript | 26 nov 2026 |
 | [**desafio-funcional**](https://github.com/Du-Edu-Duarte/desafio-funcional) | — | JavaScript | 20 nov 2026 |
