@@ -4,14 +4,14 @@
 <text class="t" x="28" y="42">Linguagens mais usadas</text>
 <clipPath id="b"><rect x="28" y="62" width="424" height="12" rx="6"/></clipPath>
 <g clip-path="url(#b)">
-<rect x="28.0" y="62" width="303.0" height="12" fill="#F1E05A"/>
-<rect x="330.5" y="62" width="95.6" height="12" fill="#8E6BD8"/>
-<rect x="425.6" y="62" width="25.2" height="12" fill="#E34C26"/>
+<rect x="28.0" y="62" width="303.2" height="12" fill="#F1E05A"/>
+<rect x="330.7" y="62" width="95.4" height="12" fill="#8E6BD8"/>
+<rect x="425.6" y="62" width="25.1" height="12" fill="#E34C26"/>
 <rect x="450.3" y="62" width="2.2" height="12" fill="#4B8BBE"/>
 </g>
 <circle cx="34" cy="103" r="6" fill="#F1E05A"/>
 <text class="l" x="48" y="108">JavaScript</text>
-<text class="p" x="224" y="108" text-anchor="end">71.3%</text>
+<text class="p" x="224" y="108" text-anchor="end">71.4%</text>
 <circle cx="254" cy="103" r="6" fill="#8E6BD8"/>
 <text class="l" x="268" y="108">CSS</text>
 <text class="p" x="444" y="108" text-anchor="end">22.4%</text>
